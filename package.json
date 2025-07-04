@@ -4,9 +4,9 @@
   "description": "",
   "main": "src/server.ts",
   "scripts": {
-    "dev": "nodemon -r tsconfig-paths/register -r dotenv/config --exec ts-node src/server.ts",
-    "start": "node -r dotenv/config dist/server.js",
-    "build": "tsc && tsc-alias",
+    "dev": "node init && nodemon -r tsconfig-paths/register -r dotenv/config --exec ts-node src/server.ts",
+    "start": "node init && node -r dotenv/config dist/server.js",
+    "build": "node init && tsc && tsc-alias",
     "lint": "eslint . --ext .ts",
     "lint:fix": "eslint . --ext .ts --fix",
     "format": "prettier --write \"src/**/*.ts\"",
